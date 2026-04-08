@@ -1,0 +1,16 @@
+# STM32CubeIDE build output
+PSOC_AC_SERVER/Debug/
+PSOC_AC_SERVER/Release/
+*.elf
+*.bin
+*.map
+*.lst
+
+# ModusToolbox build output
+NODE_1/build/
+NODE_2/build/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
